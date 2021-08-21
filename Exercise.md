@@ -113,6 +113,8 @@ hint  https://www.webdesignleaves.com/pr/plugins/swiper_js.html#h4_index_7
 
 hint  NpmItem.vue内で修正可能。
 
+https://ja.nuxtjs.org/docs/2.x/directory-structure/assets#%E7%94%BB%E5%83%8F%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB
+
 
 ### その他難問・正解つくれなかった泣
 
