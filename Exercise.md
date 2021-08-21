@@ -82,8 +82,9 @@ hint  https://www.webdesignleaves.com/pr/plugins/swiper_js.html#h4_index_7
       let showMemo = ''
       let hiddenMemo = ''
       if (文字数が超えている場合) {
-        showMemo = ???
-        hiddenMemo = ???
+　　　　// 文字を切り分ける
+        showMemo = ???.???(0, ???)
+        hiddenMemo = ???.???(???)
       }
 　　　文字数が超えていない場合はそのまま
 
