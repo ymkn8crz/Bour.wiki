@@ -72,6 +72,28 @@ hint  https://www.webdesignleaves.com/pr/plugins/swiper_js.html#h4_index_7
         </p>
         <p v-else>{{ teamItem.memo }}</p>
 ```` 
+スクリプトの処理はこんな感じ
+
+```` 
+    // 続きを読む
+    const excessMemo = computed<IExcessMemo>(() => {
+      const maxLength = ???
+      const isExcessMemo = ??? // [続きを読む]を出す条件
+      let showMemo = ''
+      let hiddenMemo = ''
+      if (文字数が超えている場合) {
+        showMemo = ???
+        hiddenMemo = ???
+      }
+　　　文字数が超えていない場合はそのまま
+
+      return {
+        isExcessMemo,
+        showMemo,
+        hiddenMemo,
+      }
+    })
+```` 
 
 
 ## 7. 
