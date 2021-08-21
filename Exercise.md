@@ -65,10 +65,10 @@ hint  https://www.webdesignleaves.com/pr/plugins/swiper_js.html#h4_index_7
 マークアップはこんな感じで
 ```` 
         <p v-if="???">
-          <span>{{ 100文字目まで }}</span
+          <span>{{ 100文字目までの文字 }}</span
           ><span class="excess"
-          ><a v-if="???" @click="100文字以降 = false">[続きを読む]</a></span
-          ><span v-if="???">{{ ??? }}</span>
+          ><a v-if="文字を隠す" @click="文字を隠す = false">[続きを読む]</a></span
+          ><span v-if=" !文字を隠す ">{{ 隠していた文字 }}</span>
         </p>
         <p v-else>{{ teamItem.memo }}</p>
 ```` 
