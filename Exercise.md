@@ -57,6 +57,18 @@ hint  https://www.webdesignleaves.com/pr/plugins/swiper_js.html#h4_index_7
 
 ・すべての文字数を表示する
 
+マークアップはこんな感じで
+```` 
+        <p v-if="???">
+          <span>{{ ??? }}</span
+          ><span class="excess"
+          ><a v-if="???" @click="???">[続きを読む]</a></span
+          ><span v-if="???">{{ ??? }}</span>
+        </p>
+        <p v-else>{{ teamItem.memo }}</p>
+```` 
+
+
 ## 7. 
 
 セリーグ画面、パリーグ画面のスライドアップ「注釈はこちら」の閉じるボタンの仕様を以下の通りにしてください。
