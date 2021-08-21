@@ -65,9 +65,9 @@ hint  https://www.webdesignleaves.com/pr/plugins/swiper_js.html#h4_index_7
 マークアップはこんな感じで
 ```` 
         <p v-if="???">
-          <span>{{ ??? }}</span
+          <span>{{ 100文字目まで }}</span
           ><span class="excess"
-          ><a v-if="???" @click="???">[続きを読む]</a></span
+          ><a v-if="???" @click="100文字以降 = false">[続きを読む]</a></span
           ><span v-if="???">{{ ??? }}</span>
         </p>
         <p v-else>{{ teamItem.memo }}</p>
@@ -93,6 +93,11 @@ hint  https://www.webdesignleaves.com/pr/plugins/swiper_js.html#h4_index_7
         showMemo,
         hiddenMemo,
       }
+    })
+
+　　// 文字数が超えていた場合、[続きを読む]で文字を隠すかどうか
+　　const state = reactive<IState>({
+      showHiddenMemo: true,
     })
 ```` 
 
