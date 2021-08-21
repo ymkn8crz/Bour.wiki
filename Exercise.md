@@ -88,3 +88,7 @@ hint  NpmItem.vue内で修正可能。
 https://github.surmon.me/vue-awesome-swiper/
 
 https://www.webdesignleaves.com/pr/plugins/swiper_js.html
+
+# from author
+
+「Bour」は ymkn8crzによる Nuxt.js × Composiotion-API × Typescript 学習作品です。
