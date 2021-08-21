@@ -51,7 +51,12 @@ hint  https://www.webdesignleaves.com/pr/plugins/swiper_js.html#h4_index_7
 
 ・100文字目までは表示し、101文字目以降は非表示にする代わりにインライン要素で`[続きを読む]`を表示
 
+<img width="722" alt="スクリーンショット 2021-08-21 205848" src="https://user-images.githubusercontent.com/75177154/130321099-7762ae1f-f1d1-4531-86d5-55592fe972d1.png">
+
 ・`[続きを読む]`クリックするとメモが全て表示される
+
+<img width="721" alt="スクリーンショット 2021-08-21 205908" src="https://user-images.githubusercontent.com/75177154/130321102-6f0a75f4-2577-4627-a554-41773a0e8a5a.png">
+
 
 メモが100文字以内のとき
 
